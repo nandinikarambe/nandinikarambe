@@ -1,26 +1,23 @@
 # Hi, I'm Nandini Karambe! 👋
 
-### Data Science Student | Python | Machine Learning | SQL
+### Final-Year Computer Science Engineering Student | Data Science
 
-I'm a final-year Computer Science Engineering student specializing in Data Science at St. Vincent Pallotti College of Engineering and Technology, Nagpur.
+I'm a passionate Data Science student interested in building practical solutions using Python, Machine Learning, Data Analytics, and SQL.
 
-I am passionate about Data Science, Machine Learning, and building practical technology solutions. I enjoy exploring datasets, developing predictive models, and solving real-world problems using Python.
+I enjoy working on real-world problems, exploring datasets, developing predictive models, and transforming data into meaningful insights.
 
-## 🚀 Featured Projects
+🎓 **Education:** B.Tech – CSE (Data Science)  
+🏫 **College:** St. Vincent Pallotti College of Engineering and Technology, Nagpur
 
-🔹 **Driver Behaviour Classification Using Sensor Fusion**
-- Classifying driving behaviour into Safe, Moderate, and Aggressive categories.
-- Exploring sensor data and machine learning techniques.
+### 🚀 Featured Projects
 
-🔹 **Cervical Dilatation Monitoring and Early Risk Prediction**
-- Developing a healthcare-focused risk prediction application.
-- Using machine learning to support maternal and fetal risk monitoring.
+| Project | Description | Technologies |
+|---|---|---|
+| Driver Behaviour Classification | Classifying driving patterns into Safe, Moderate, and Aggressive categories using sensor data and Machine Learning. | Python, ML, Sensor Fusion, IoT |
+| Cervical Dilatation Monitoring & Early Risk Prediction | Software-based healthcare risk prediction and monitoring application. | Python, Scikit-learn, Streamlit |
+| SAE Vehicle Telemetry Analysis | Vehicle telemetry data acquisition and analysis for monitoring vehicle parameters. | Python, IoT, Sensors |
 
-🔹 **SAE Vehicle Telemetry Analysis**
-- Working with vehicle telemetry and sensor data.
-- Exploring vehicle parameter monitoring and data analysis.
-
-## 💻 Technical Skills
+### 💻 Technical Skills
 
 - **Programming:** Python, SQL
 - **Data Science:** Pandas, NumPy, Data Preprocessing
@@ -28,22 +25,18 @@ I am passionate about Data Science, Machine Learning, and building practical tec
 - **Visualization:** Power BI, Matplotlib
 - **Tools:** Google Colab, VS Code, Git, GitHub
 
-## 📚 Currently Learning
+### 📌 Currently Working On
 
-- Machine Learning
-- Data Analytics
-- Python Development
-- Model Deployment
-- SQL and Database Management
+- Improving my Machine Learning and Data Science skills.
+- Developing practical end-to-end projects.
+- Exploring model deployment and application development.
+- Preparing for technical opportunities in Data Science and Python development.
 
-## 🎯 Career Interests
+### 🤝 Connect With Me
 
-Data Science | Data Analytics | Python Development | Machine Learning
-
-## 🤝 Connect With Me
-
-- GitHub: https://github.com/nandinikarambe
+- GitHub: [@nandinikarambe](https://github.com/nandinikarambe)
+- Email: nandinikarambe9@gmail.com
 
 ---
 
-⭐ Thanks for visiting my profile! Feel free to explore my projects and repositories.
+⭐ Thank you for visiting my profile! Feel free to explore my repositories and projects.
